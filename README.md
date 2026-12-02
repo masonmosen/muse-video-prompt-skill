@@ -6,7 +6,7 @@
 
 ## Demo
 
-> **Text-only demo for now.** Muse built-in video generation is currently blocked upstream by region (403 `video_not_available`, still blocked as of 2026-11-05; checked daily at 09:06). No new demo clip can be generated until it is unblocked, so this section quotes the case library instead of showing a clip.
+> **Text-only demo for now.** Muse built-in video generation is currently blocked upstream by region (403 `video_not_available`, still blocked as of 2026-12-01). No new demo clip can be generated until it is unblocked, so this section quotes the case library instead of showing a clip.
 >
 > - **Hangzhou National Day trip, 30.04s, 9:16** — full-chain case: prompt → multi-segment stitching → frame verification (see `references/cases/`).
 > - **Mahjong, 30s** — negative case, kept as a limit: snapshot does not lock faces; the three segments used different people.
