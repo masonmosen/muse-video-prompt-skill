@@ -88,6 +88,10 @@ muse-video-prompt-skill/
 - ✅ Video prompt experiments, short video generation, multi-segment long videos, prompt craft
 - ❌ Projects needing strong face-lock → use Seedance / third-party video models (this skill will tell you so)
 
+## Sister skill: Muse Realism Studio
+
+**Want it to look like a real person filmed on a phone?** See the sister skill [**Muse Realism Studio**](https://github.com/masonmosen/muse-realism-studio) — the calibrated phone-shot standard, an AI-look diagnosis table, and three photorealism routes. Use this skill to structure the piece; use Realism Studio when realism is the whole point.
+
 ## License
 
 MIT © 2026 Mason Mosen

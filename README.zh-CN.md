@@ -68,6 +68,10 @@ git clone https://github.com/masonmosen/muse-video-prompt-skill.git
 - ✅ 视频提示词实验、短视频生成、多段拼长片、提示词写法打磨
 - ❌ 需要强锁脸的项目 → 走 Seedance / 第三方视频模型（本 skill 会明确告诉你）
 
+## 姊妹技能：Muse Realism Studio
+
+**想要真人手机拍的感觉？** 看姊妹技能 [**Muse Realism Studio（真人写实）**](https://github.com/masonmosen/muse-realism-studio)——校准过的「手机拍」标准、AI 感诊断表、三条真人感路线。本技能管结构，真人感是全部重点时用它。
+
 ## License
 
 MIT © 2026 Mason Mosen
