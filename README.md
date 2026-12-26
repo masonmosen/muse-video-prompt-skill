@@ -25,6 +25,16 @@ Case notes from the library (see `references/cases/`):
 - **Hangzhou National Day trip, 30.04s, 9:16** — full-chain case: prompt → multi-segment stitching → frame verification.
 - **Mahjong, 30s** — negative case, kept as a limit: snapshot does not lock faces; the three segments used different people.
 
+## Gallery
+
+Generated example frames showing the range of looks this skill targets — cinematic, product, anime, and phone-shot realism:
+
+| Cinematic — rainy Tokyo | Product ad — mechanical watch |
+|---|---|
+| ![Cinematic rainy Tokyo](assets/gallery/cinematic-rainy-tokyo.jpg) | ![Product watch ad](assets/gallery/product-watch-ad.jpg) |
+| **Anime — seaside slope** | **Phone-shot realism — Shanghai breakfast stall** |
+| ![Anime seaside slope](assets/gallery/anime-seaside-slope.jpg) | ![Phone-shot breakfast stall](assets/gallery/phone-shot-breakfast-stall.jpg) |
+
 ## Install
 
 ```bash

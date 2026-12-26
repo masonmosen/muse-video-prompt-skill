@@ -25,6 +25,16 @@
 - **杭州国庆游 30.04 秒 9:16**——整链案例：提示词 → 多段拼接 → 抽帧验证。
 - **麻将 30 秒**——反面案例，保留为边界记录：snapshot 不锁脸，三段用了不同的人。
 
+## 效果图
+
+生成的示例静帧，展示本技能覆盖的四种典型风格——电影剧照、产品广告、动画、手机直拍真实感：
+
+| 电影剧照风 · 雨夜东京 | 产品广告风 · 机械腕表 |
+|---|---|
+| ![电影剧照风雨夜东京](assets/gallery/cinematic-rainy-tokyo.jpg) | ![产品广告风机械腕表](assets/gallery/product-watch-ad.jpg) |
+| **动画风 · 海边坡道** | **手机直拍真实感 · 上海早餐摊** |
+| ![动画风海边坡道](assets/gallery/anime-seaside-slope.jpg) | ![手机直拍上海早餐摊](assets/gallery/phone-shot-breakfast-stall.jpg) |
+
 ## 安装
 
 ```bash
