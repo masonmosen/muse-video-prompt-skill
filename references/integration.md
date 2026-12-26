@@ -1,6 +1,6 @@
 # CueShot 链路集成
 
-本 skill 与 Mason 自研的两个 CueShot skill 组成完整链路：
+本 skill 与配套的镜头设计与审片 skill 组成完整链路：
 
 ```
 cinematic-shot-design（生成前）
